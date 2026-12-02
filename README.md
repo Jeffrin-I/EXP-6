@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | SHARIF AHAMED.S | **Reg. No.:** | 26019459 |
+| **Name:** | JEFFRIN I | **Reg. No.:** | 212225240060 |
 |---|---|---|---|
-| **Date:** | 1.12.2026 | **Batch / Section:** | 26ODJ135 |
+| **Date:** | 2.12.2026 | **Batch / Section:** | 26OD2248 |
 
 ---
 

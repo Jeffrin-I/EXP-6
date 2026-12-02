@@ -5,7 +5,7 @@
 | **Date:** | 2.12.2026 | **Batch / Section:** | 26OD2248 |
 
 ---
-
+ 
 ## AIM
 
 To measure the output voltage with respect to the displacement of the core of an LVDT (in both positive and negative directions) using the Virtual Lab, and to find the graphical relationship between the two.

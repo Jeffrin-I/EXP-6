@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | JEFFRIN I| **Reg. No.:** | 212225240060 |
+| **Name:** | JEFFRIN I | **Reg. No.:** | 212225240060 |
 |---|---|---|---|
-| **Date:** |06-12-26 | **Batch / Section:** |26OD2248 |
+| **Date:** | 07-12-2026 | **Batch / Section:** | 26OD2248 |
 
 ---
 
@@ -47,76 +47,44 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1536" height="1024" alt="Transformer Circuit Schematic with Voltage Labels" src="https://github.com/user-attachments/assets/64a3c706-6bfb-47c0-97ad-6f4332c7226d" />
 
 **Figure 1:** LVDT – construction and circuit diagram
 
 ## SIMULATION USING VIRTUAL LAB
 
-Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
-
 ### A. Positive displacement of core
 
-<img width="1371" height="787" alt="WhatsApp Image 2026-12-05 at 07 44 38 (1)" src="https://github.com/user-attachments/assets/df9391ed-380d-42bc-b812-01fde019ca5e" />
+<img width="820" height="487" alt="f2" src="https://github.com/user-attachments/assets/8b575be1-4971-4b1a-b9ad-1d6365269a54" />
 
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-<img width="1377" height="797" alt="WhatsApp Image 2026-12-05 at 07 44 52" src="https://github.com/user-attachments/assets/f8c4e501-719d-4b2c-9754-5289d85b2042" />
+<img width="904" height="528" alt="f3" src="https://github.com/user-attachments/assets/f93d361f-c569-4a33-963f-641afcb1efd3" />
 
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
-## OBSERVATION TABLE
-
-**Input voltage Vin = 7V      Frequency f = 1000Hz      Null voltage = 0 V**
-
-### A. Positive displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 |0.5 |0.22 |
-| 2 |1.0 | 0.44|
-| 3 |1.5 | 0.66|
-| 4 |2.0 |0.88 |
-| 5 |2.5 |1.10 |
-| 6 |3.0 |1.32 |
-| 7 |3.5 |1.54 |
-| 8 |4.0 |1.76 |
-| 9 |4.5 |1.98 |
-|10 |5.0|2.20|
-### B. Negative displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 |-0.5 |-0.22 |
-| 2 |-1.0 |-0.44 |
-| 3 |-1.5 |-0.66 |
-| 4 |-2.0 |-0.88 |
-| 5 |-2.5 |-1.10 |
-| 6 |-3.0 |-1.32 |
-| 7 |-3.5 |-1.54 |
-| 8 |-4.0 |-1.76 |
-| 9 |-4.5 |-1.98 |
-| 10 |-5.0 |-2.20 |
-
 ## FORMULA
 
 - **Sensitivity S = ΔVo / Δx (V/mm)**
-
-ΔVo – change in output voltage; Δx – corresponding change in core displacement.
+- ΔVo – change in output voltage; Δx – corresponding change in core displacement.
+- RMS voltage: \(V_{\mathrm{rms}}=\frac{V_m}{\sqrt{2}}\)
+- Peak voltage: \(V_m=\sqrt{2}V_{\mathrm{rms}}\)
+- Time period: \(T=\frac{1}{f}\)
+- Frequency: \(f=\frac{1}{T}\)
+- Angular frequency: \(\omega=2\pi f\)
+- Instantaneous voltage: \(v=V_m\sin(\omega t)\)
+- Peak-to-peak voltage: \(V_{pp}=2V_m\)
+- Phase difference: \(\phi=\frac{\Delta t}{T}\times360^\circ\)
 
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
 
-<img width="779" height="608" alt="WhatsApp Image 2026-12-06 at 22 31 51" src="https://github.com/user-attachments/assets/5377154e-6089-40a2-b842-20d314a8dab6" />
-
-
-<img width="941" height="809" alt="WhatsApp Image 2026-12-06 at 22 31 51" src="https://github.com/user-attachments/assets/8f545050-3575-403f-83ee-b23971602770" />
-
+<img width="1199" height="1312" alt="Engineering Waveform Calculations Notebook" src="https://github.com/user-attachments/assets/c6f81b30-fba7-44c5-a17a-cd2446e68355" />
 
 **Figure 4:** LVDT characteristics
 
